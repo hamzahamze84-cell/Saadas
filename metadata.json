@@ -1,0 +1,6 @@
+{
+  "name": "Seada's Collection — ሰዓዳስ ኮሌክሽን",
+  "description": "Ultra-luxury modest fashion, curated Dubai & Turkish abayas, luxury silk hijabs, and Eid & bridal wear in Bole 14/15, Addis Ababa, Ethiopia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
